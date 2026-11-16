@@ -768,6 +768,100 @@ paid by platforms. Runs entirely in the browser, nothing leaves it.
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Milky%20Way.png" width="24" /> [event-horizon](https://github.com/kevin9327/event-horizon)
+`JavaScript`
+
+A real-time black hole in **one `<script>` tag**, about 38 kB.
+Every pixel traces its light ray, so the lensing is computed,
+not faked with a texture.
+[Live demo](https://kevin9327.github.io/event-horizon/).
+
+</td>
+<td width="50%" valign="top">
+
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Magnet.png" width="24" /> [ferro-ui](https://github.com/kevin9327/ferro-ui)
+`JavaScript`
+
+Ferrofluid UI controls: a ray-marched toggle, slider, knob,
+hold button and loader that **grow real Rosensweig spikes**.
+One script, no dependencies.
+[Live demo](https://kevin9327.github.io/ferro-ui/).
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Artist%20Palette.png" width="24" /> [fx-dict](https://github.com/kevin9327/fx-dict)
+`JavaScript`
+
+이펙트 사전: **54 visual effects with Korean and English names**,
+live on your own photo or webcam. Copy the shader or export
+one HTML file.
+[Live demo](https://kevin9327.github.io/fx-dict/).
+
+</td>
+<td width="50%" valign="top">
+
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Watch.png" width="24" /> [mainspring](https://github.com/kevin9327/mainspring)
+`JavaScript`
+
+A mechanical watch in **33 floating pieces that still keeps
+real time**: every hand runs through a real gear train, the
+escape wheel ticking 5× a second.
+[Live demo](https://kevin9327.github.io/mainspring/).
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Mirror.png" width="24" /> [glass-elements](https://github.com/kevin9327/glass-elements)
+`JavaScript`
+
+Liquid glass for the web: drop-in custom elements with
+**real WebGL refraction** and spring physics. One file,
+any framework or none.
+[Live demo](https://kevin9327.github.io/glass-elements/).
+
+</td>
+<td width="50%" valign="top">
+
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Coat.png" width="24" /> [rack](https://github.com/kevin9327/rack)
+`JavaScript`
+
+An open-source storefront where products **hang on a clothing
+rail** you drag, flick and pull pieces off. 10 garment types ×
+16 fabrics, drawn in code.
+[Live demo](https://kevin9327.github.io/rack/).
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Pinching%20Hand.png" width="24" /> [feel](https://github.com/kevin9327/feel)
+`JavaScript`
+
+**12 gestures that feel right**, each one live, tunable and
+copy-paste, plus the 3 KB physics file behind them.
+[Live demo](https://kevin9327.github.io/feel/).
+
+</td>
+<td width="50%" valign="top">
+
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Electric%20Plug.png" width="24" /> [cables](https://github.com/kevin9327/cables)
+`JavaScript`
+
+Node-editor wires with **real rope physics**: sag, pluck,
+zip-tie, cut and plug. One ~5 KB file, no dependencies.
+[Live demo](https://kevin9327.github.io/cables/).
+
+</td>
+</tr>
 </table>
 
 <sub>Also on the shelf: <a href="https://kevin9327.github.io/jangteo-story/">jangteo-story</a> (three photos and one sentence from a market stall, turned into a 30-second story and a QR code on the stall) · <a href="https://github.com/kevin9327/balju-radar">balju-radar</a> (a weekly lead report on public tenders) · <a href="https://github.com/kevin9327/github-trending-daily">github-trending-daily</a> (GitHub Trending, snapshotted daily by Playwright on Actions) · <a href="https://github.com/kevin9327/dsh-hwp">dsh-hwp</a> (a DeepSeek Harness plugin that lets agents read Korean HWP and HWPX documents as Markdown or text) · hackathon prototypes <a href="https://github.com/kevin9327/protocol-sift-sentinel">protocol-sift-sentinel</a>, <a href="https://github.com/kevin9327/zipcode-cloud-relay">zipcode-cloud-relay</a> and <a href="https://github.com/kevin9327/shortsflow-ops-agent">shortsflow-ops-agent</a>.</sub>
