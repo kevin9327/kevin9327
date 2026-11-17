@@ -1234,6 +1234,14 @@ with X character counts. [Live demo](https://kevin9327.github.io/ggumim/).
 </td>
 <td width="50%" valign="top">
 
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Ticket.png" width="24" /> [fan-ticket](https://github.com/kevin9327/fan-ticket)
+`JavaScript`
+
+기념 티켓 메이커: **a photo in, a keepsake ticket out**:
+concert, movie and boarding-pass designs, colours picked from
+the photo, a Code 128 barcode and QR that really scan, and a stub
+you can tear off. [Live demo](https://kevin9327.github.io/fan-ticket/).
+
 </td>
 </tr>
 </table>
