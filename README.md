@@ -1306,6 +1306,14 @@ test and a year chart, in 8 Korean cities. [Live demo](https://kevin9327.github.
 </td>
 <td width="50%" valign="top">
 
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Briefcase.png" width="24" /> [chwijun](https://github.com/kevin9327/chwijun)
+`JavaScript`
+
+취준 보드: **a job-hunt board on one page**:
+job sites ranked by goal, applications dragged
+between stages, deadline D-days, calendar alarms (.ics)
+and a Korean cover-letter counter. [Live demo](https://kevin9327.github.io/chwijun/).
+
 </td>
 </tr>
 </table>
