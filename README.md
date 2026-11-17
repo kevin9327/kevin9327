@@ -1127,7 +1127,7 @@ and NEIS bytes for essays. [Live demo](https://kevin9327.github.io/matchum/).
 <tr>
 <td width="50%" valign="top">
 
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Artist%20Palette.png" width="24" /> [color-wheel](https://github.com/kevin9327/color-wheel)
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Artist%20Palette.png" width="24" /> [color-wheel](https://github.com/kevin9327/color-wheel)
 `JavaScript`
 
 배색 휠: **colour harmonies on an OKLCH wheel**: drag one colour
