@@ -1354,6 +1354,14 @@ current, call a whale, switch 낮 · 노을 · 밤. [Live demo](https://kevin932
 </td>
 <td width="50%" valign="top">
 
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Baby.png" width="24" /> [born-where](https://github.com/kevin9327/born-where)
+`JavaScript`
+
+어디서 태어날까: **be one of this year's babies**:
+born on a night map of 2026's 132M births (UN),
+then live year by year on your country's WHO life
+table, with real odds for power, internet, city. [Live demo](https://kevin9327.github.io/born-where/).
+
 </td>
 </tr>
 </table>
