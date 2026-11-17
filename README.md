@@ -1209,7 +1209,7 @@ from-scratch hidden-line renderer. [Live demo](https://kevin9327.github.io/rooml
 
 </td>
 <td width="50%" valign="top">
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Open%20Book.png" width="24" /> [jungcheol](https://github.com/kevin9327/jungcheol)
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Printer.png" width="24" /> [jungcheol](https://github.com/kevin9327/jungcheol)
 `JavaScript`
 
 중철 책 메이커: **page images in, a booklet PDF out**:
