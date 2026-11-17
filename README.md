@@ -1186,6 +1186,14 @@ Korean name, plus a name quiz. [Live demo](https://kevin9327.github.io/design-la
 </td>
 <td width="50%" valign="top">
 
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Spiral%20Calendar.png" width="24" /> [geulssi](https://github.com/kevin9327/geulssi)
+`JavaScript`
+
+글씨 달력: **a child's handwriting, as a calendar and a font**:
+one photo of 0–9 and the weekday letters becomes a monthly
+calendar (phone, A4, desktop) and a real .ttf, made in the
+browser. [Live demo](https://kevin9327.github.io/geulssi/).
+
 </td>
 </tr>
 </table>
