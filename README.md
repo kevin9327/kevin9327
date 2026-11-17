@@ -1402,6 +1402,14 @@ and closest to 2024 Chad. [Live demo](https://kevin9327.github.io/since-1960/).
 </td>
 <td width="50%" valign="top">
 
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Guitar.png" width="24" /> [capo-chords](https://github.com/kevin9327/capo-chords)
+`JavaScript`
+
+카포 몇 프렛?: **pick a song key and a progression**,
+get the capo with the easiest chord shapes, then
+strum along on a touch guitar neck. E♭ 왕도 진행
+becomes C-key F G Em Am at capo 3. [Live demo](https://kevin9327.github.io/capo-chords/).
+
 </td>
 </tr>
 </table>
