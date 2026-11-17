@@ -993,6 +993,15 @@ and a spine-width calculator.
 
 </td>
 <td width="50%" valign="top">
+
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Graduation%20Cap.png" width="24" /> [student-perks](https://github.com/kevin9327/student-perks)
+`JavaScript`
+
+학교 메일로 공짜인 것들: **25 free or discounted student perks**
+for design and dev students, from Figma and JetBrains to
+Autodesk. Stamp what you claimed, see when to re-verify.
+[Live demo](https://kevin9327.github.io/student-perks/).
+
 </td>
 </tr>
 </table>
