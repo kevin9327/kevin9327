@@ -1089,6 +1089,15 @@ full-res transparent PNG. [Live demo](https://kevin9327.github.io/nukki/).
 
 </td>
 <td width="50%" valign="top">
+
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Speech%20Balloon.png" width="24" /> [story-sticker](https://github.com/kevin9327/story-sticker)
+`JavaScript`
+
+스토리 스티커: **Korean text stickers for stories**: speech
+bubbles, clouds, shout bursts, hearts and tape in six Korean
+fonts with a die-cut white border, copied as a PNG you paste
+straight into a story. [Live demo](https://kevin9327.github.io/story-sticker/).
+
 </td>
 </tr>
 </table>
