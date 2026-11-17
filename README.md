@@ -1209,6 +1209,7 @@ from-scratch hidden-line renderer. [Live demo](https://kevin9327.github.io/rooml
 
 </td>
 <td width="50%" valign="top">
+
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Printer.png" width="24" /> [jungcheol](https://github.com/kevin9327/jungcheol)
 `JavaScript`
 
@@ -1216,6 +1217,22 @@ from-scratch hidden-line renderer. [Live demo](https://kevin9327.github.io/rooml
 pages imposed in fold order for a home duplex printer,
 A5 / B6 / A6, right-bound manga, 3mm bleed with crop
 marks, all in the browser. [Live demo](https://kevin9327.github.io/jungcheol/).
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Ribbon.png" width="24" /> [ggumim](https://github.com/kevin9327/ggumim)
+`JavaScript`
+
+꾸밈 문자: **cute text decorations, one tap to copy**:
+369 kaomoji, sparkles, dividers and frames, searchable in
+Korean and by initial consonants; your text in every frame,
+with X character counts. [Live demo](https://kevin9327.github.io/ggumim/).
+
+</td>
+<td width="50%" valign="top">
 
 </td>
 </tr>
