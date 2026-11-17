@@ -1066,7 +1066,7 @@ or saved as PNG, zip or sprite.
 </td>
 <td width="50%" valign="top">
 
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Framed%20Picture.png" width="24" /> [img-slim](https://github.com/kevin9327/img-slim)
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Framed%20Picture.png" width="24" /> [img-slim](https://github.com/kevin9327/img-slim)
 `JavaScript`
 
 사진 용량 줄이기: **shrinks photos and screenshots in the browser**
