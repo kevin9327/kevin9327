@@ -1162,6 +1162,14 @@ vector SVG or a 2400 px PNG. [Live demo](https://kevin9327.github.io/dotwork/).
 </td>
 <td width="50%" valign="top">
 
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Dizzy.png" width="24" /> [motion-dict](https://github.com/kevin9327/motion-dict)
+`JavaScript`
+
+모션 사전: **64 UI motions, found by their Korean names**:
+drag the easing curve or spring, slow it to 0.25× with a
+ghost trail, compare with the original, then copy CSS,
+Tailwind, JS or React code. [Live demo](https://kevin9327.github.io/motion-dict/).
+
 </td>
 </tr>
 </table>
