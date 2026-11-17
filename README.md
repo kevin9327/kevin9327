@@ -1138,6 +1138,14 @@ colour-blind views, export CSS or Tailwind. [Live demo](https://kevin9327.github
 </td>
 <td width="50%" valign="top">
 
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rainbow.png" width="24" /> [gradation](https://github.com/kevin9327/gradation)
+`JavaScript`
+
+그라데이션: **gradients mixed the smooth way**: drag linear,
+radial, conic and mesh gradients, mix in OKLCH so blue to
+yellow never goes grey, add grain, then copy CSS or Tailwind
+or save a wallpaper PNG. [Live demo](https://kevin9327.github.io/gradation/).
+
 </td>
 </tr>
 </table>
