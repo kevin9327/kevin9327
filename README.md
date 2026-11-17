@@ -1066,6 +1066,14 @@ or saved as PNG, zip or sprite.
 </td>
 <td width="50%" valign="top">
 
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Framed%20Picture.png" width="24" /> [img-slim](https://github.com/kevin9327/img-slim)
+`JavaScript`
+
+사진 용량 줄이기: **shrinks photos and screenshots in the browser**
+(JPG, WebP, lossy PNG), fits them under 1MB / 500KB / 200KB and
+strips GPS and camera data. Nothing is uploaded.
+[Live demo](https://kevin9327.github.io/img-slim/).
+
 </td>
 </tr>
 </table>
