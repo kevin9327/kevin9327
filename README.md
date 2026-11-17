@@ -1330,6 +1330,14 @@ take-home, plus a 대청교 scholarship mode. [Live demo](https://kevin9327.gith
 </td>
 <td width="50%" valign="top">
 
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Notebook%20with%20Decorative%20Cover.png" width="24" /> [geurim-desk](https://github.com/kevin9327/geurim-desk)
+`JavaScript`
+
+그림 책상: **a desk for drawing by hand**:
+references on one board with 흑백 and 명도 단계 checks,
+a focus timer that fills a calendar, today's list,
+and a buddy who levels up as you draw. [Live demo](https://kevin9327.github.io/geurim-desk/).
+
 </td>
 </tr>
 </table>
