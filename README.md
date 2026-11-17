@@ -1340,6 +1340,22 @@ and a buddy who levels up as you draw. [Live demo](https://kevin9327.github.io/g
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Tropical%20Fish.png" width="24" /> [sky-aquarium](https://github.com/kevin9327/sky-aquarium)
+`JavaScript`
+
+하늘 수족관: **an aquarium hung over the street**:
+a school of fish swims in a sea canopy above the shops,
+casting shadows on the road. Tap to feed, drag for a
+current, call a whale, switch 낮 · 노을 · 밤. [Live demo](https://kevin9327.github.io/sky-aquarium/).
+
+</td>
+<td width="50%" valign="top">
+
+</td>
+</tr>
 </table>
 
 <sub>Also on the shelf: <a href="https://kevin9327.github.io/jangteo-story/">jangteo-story</a> (three photos and one sentence from a market stall, turned into a 30-second story and a QR code on the stall) · <a href="https://github.com/kevin9327/balju-radar">balju-radar</a> (a weekly lead report on public tenders) · <a href="https://github.com/kevin9327/github-trending-daily">github-trending-daily</a> (GitHub Trending, snapshotted daily by Playwright on Actions) · <a href="https://github.com/kevin9327/dsh-hwp">dsh-hwp</a> (a DeepSeek Harness plugin that lets agents read Korean HWP and HWPX documents as Markdown or text) · hackathon prototypes <a href="https://github.com/kevin9327/protocol-sift-sentinel">protocol-sift-sentinel</a>, <a href="https://github.com/kevin9327/zipcode-cloud-relay">zipcode-cloud-relay</a> and <a href="https://github.com/kevin9327/shortsflow-ops-agent">shortsflow-ops-agent</a>.</sub>
