@@ -1426,6 +1426,14 @@ says which way and how far ("양천구는 서쪽으로
 </td>
 <td width="50%" valign="top">
 
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Food/Cooking.png" width="24" /> [omurice](https://github.com/kevin9327/omurice)
+`JavaScript`
+
+케첩 한 줄: **write on an omelette in ketchup**
+with a finger or a mouse. Same squeeze, same flow,
+so fast strokes come out thin, slow ones thick and
+a pause makes a blob. [Live demo](https://kevin9327.github.io/omurice/).
+
 </td>
 </tr>
 </table>
