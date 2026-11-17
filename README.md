@@ -1258,6 +1258,14 @@ at real size, orbit and lens control, hidden lines dashed, and
 </td>
 <td width="50%" valign="top">
 
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Person%20Cartwheeling.png" width="24" /> [croquis-pose](https://github.com/kevin9327/croquis-pose)
+`JavaScript`
+
+크로키 포즈: **a 3D mannequin for gesture drawing**:
+20 poses at any angle, from below and above, 6.5–8.5 heads,
+silhouette or line style, and a 30 s–5 min croquis timer
+with a practice sheet. [Live demo](https://kevin9327.github.io/croquis-pose/).
+
 </td>
 </tr>
 </table>
