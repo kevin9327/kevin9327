@@ -1076,6 +1076,21 @@ strips GPS and camera data. Nothing is uploaded.
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Scissors.png" width="24" /> [nukki](https://github.com/kevin9327/nukki)
+`JavaScript`
+
+누끼 따기: **removes photo backgrounds in the browser** with an
+on-device model, then erase / keep brushes, colour or blurred
+backgrounds, a soft shadow and square shop thumbnails, saved as
+full-res transparent PNG. [Live demo](https://kevin9327.github.io/nukki/).
+
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
 </table>
 
 <sub>Also on the shelf: <a href="https://kevin9327.github.io/jangteo-story/">jangteo-story</a> (three photos and one sentence from a market stall, turned into a 30-second story and a QR code on the stall) · <a href="https://github.com/kevin9327/balju-radar">balju-radar</a> (a weekly lead report on public tenders) · <a href="https://github.com/kevin9327/github-trending-daily">github-trending-daily</a> (GitHub Trending, snapshotted daily by Playwright on Actions) · <a href="https://github.com/kevin9327/dsh-hwp">dsh-hwp</a> (a DeepSeek Harness plugin that lets agents read Korean HWP and HWPX documents as Markdown or text) · hackathon prototypes <a href="https://github.com/kevin9327/protocol-sift-sentinel">protocol-sift-sentinel</a>, <a href="https://github.com/kevin9327/zipcode-cloud-relay">zipcode-cloud-relay</a> and <a href="https://github.com/kevin9327/shortsflow-ops-agent">shortsflow-ops-agent</a>.</sub>
