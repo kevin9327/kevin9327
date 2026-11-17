@@ -1388,6 +1388,22 @@ planets and the Moon, checked against JPL Horizons. [Live demo](https://kevin932
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Chart%20Increasing.png" width="24" /> [since-1960](https://github.com/kevin9327/since-1960)
+`JavaScript`
+
+그때 한국은: **guess where Korea stood in 1960**,
+then play 64 years of World Bank data across 213
+countries. 1960 Korea ($1,038) sat just below Ghana
+and closest to 2024 Chad. [Live demo](https://kevin9327.github.io/since-1960/).
+
+</td>
+<td width="50%" valign="top">
+
+</td>
+</tr>
 </table>
 
 <sub>Also on the shelf: <a href="https://kevin9327.github.io/jangteo-story/">jangteo-story</a> (three photos and one sentence from a market stall, turned into a 30-second story and a QR code on the stall) · <a href="https://github.com/kevin9327/balju-radar">balju-radar</a> (a weekly lead report on public tenders) · <a href="https://github.com/kevin9327/github-trending-daily">github-trending-daily</a> (GitHub Trending, snapshotted daily by Playwright on Actions) · <a href="https://github.com/kevin9327/dsh-hwp">dsh-hwp</a> (a DeepSeek Harness plugin that lets agents read Korean HWP and HWPX documents as Markdown or text) · hackathon prototypes <a href="https://github.com/kevin9327/protocol-sift-sentinel">protocol-sift-sentinel</a>, <a href="https://github.com/kevin9327/zipcode-cloud-relay">zipcode-cloud-relay</a> and <a href="https://github.com/kevin9327/shortsflow-ops-agent">shortsflow-ops-agent</a>.</sub>
