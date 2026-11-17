@@ -1449,6 +1449,15 @@ burns. [Live demo](https://kevin9327.github.io/bungeoppang/).
 
 </td>
 <td width="50%" valign="top">
+
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Droplet.png" width="24" /> [mulgam](https://github.com/kevin9327/mulgam)
+`JavaScript`
+
+물감 섞기 실험실: **mix real paint, not pixels.**
+Squeeze, stir with a knife, and blue + yellow turns
+green (spectral Kubelka–Munk). Pick any colour and
+it finds the drops. [Live demo](https://kevin9327.github.io/mulgam/).
+
 </td>
 </tr>
 </table>
