@@ -1052,6 +1052,22 @@ shadow controls and high-res PNG export, all in the browser.
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Symbols/Input%20Symbols.png" width="24" /> [ko-icons](https://github.com/kevin9327/ko-icons)
+`JavaScript`
+
+아이콘 한글 검색: **2,054 free icons you can search in Korean**
+(words or 초성 like ㅈㅂㄱㄴ), restyled live and copied as SVG / JSX
+or saved as PNG, zip or sprite.
+[Live demo](https://kevin9327.github.io/ko-icons/).
+
+</td>
+<td width="50%" valign="top">
+
+</td>
+</tr>
 </table>
 
 <sub>Also on the shelf: <a href="https://kevin9327.github.io/jangteo-story/">jangteo-story</a> (three photos and one sentence from a market stall, turned into a 30-second story and a QR code on the stall) · <a href="https://github.com/kevin9327/balju-radar">balju-radar</a> (a weekly lead report on public tenders) · <a href="https://github.com/kevin9327/github-trending-daily">github-trending-daily</a> (GitHub Trending, snapshotted daily by Playwright on Actions) · <a href="https://github.com/kevin9327/dsh-hwp">dsh-hwp</a> (a DeepSeek Harness plugin that lets agents read Korean HWP and HWPX documents as Markdown or text) · hackathon prototypes <a href="https://github.com/kevin9327/protocol-sift-sentinel">protocol-sift-sentinel</a>, <a href="https://github.com/kevin9327/zipcode-cloud-relay">zipcode-cloud-relay</a> and <a href="https://github.com/kevin9327/shortsflow-ops-agent">shortsflow-ops-agent</a>.</sub>
