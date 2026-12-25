@@ -1,3 +1,15 @@
+<!-- abyssal-raid-3d:start -->
+<div align="center">
+
+<a href="https://github.com/kevin9327/kevin9327/blob/main/assets/abyssal-raid-3d.mp4" title="ABYSSAL RAID // 3D — True 120 FPS Real Character & Abyssal Dragon Boss Multi-Attack Raid (16-Gate Phantom Blades, 10-Meteor Rain, Dragon Breath Clash & 180K GPU Particles)"><img src="https://raw.githubusercontent.com/kevin9327/kevin9327/main/assets/abyssal-raid-3d.webp?v=20261225" width="100%" alt="ABYSSAL RAID // 3D — kevin9327: true 120fps Nano Banana real cyber-hunter & colossal Abyssal Void Dragon boss sprites composited in a full-3D RTX 5080 CUDA arena with 180,000 3D particles, 7-layer phantom afterimages, 8-hit blitz & sub-mob shatter, Boss claw slam & 10-meteor rain counterattack, 16-gate magic halo phantom blade barrage, Dragon Breath vs Twin-Blade Singularity clash, 4-frame sakuga dimension cleave, and live reactive Boss HP bar & 40-hit combo counter" /></a>
+
+<sub><b>ABYSSAL RAID // 3D</b> &mdash; <b>120 fps</b> <b>Nano Banana</b> real character &amp; colossal boss sprites &times; RTX 5080 CUDA full-3D multi-attack raid: <b>Cyber-Hunter (8-Hit Blitz + 7-Layer Afterimages + 16-Gate Phantom Blade Halo) vs Abyssal Void Dragon Boss (Claw Slam + 10-Meteor Rain + Dragon Breath Cannon) + 180,000 3D particles &amp; Sakuga Boss Break</b> &middot; 40 fps inline WebP &middot; click for <a href="https://github.com/kevin9327/kevin9327/blob/main/assets/abyssal-raid-3d.mp4">True 120 fps HD MP4</a></sub>
+
+<br/><br/>
+
+</div>
+<!-- abyssal-raid-3d:end -->
+
 <!-- domain-clash-3d:start -->
 <div align="center">
 
@@ -9,18 +21,6 @@
 
 </div>
 <!-- domain-clash-3d:end -->
-
-<!-- vfx-ultimate:start -->
-<div align="center">
-
-<a href="https://github.com/kevin9327/kevin9327/blob/main/assets/vfx-ultimate.mp4" title="HOLLOW SINGULARITY — True 120 FPS GPU Fluid, 100K-Particle & Black Hole Skill VFX"><img src="https://raw.githubusercontent.com/kevin9327/kevin9327/main/assets/vfx-ultimate.webp?v=20261225-2" width="100%" alt="HOLLOW SINGULARITY — kevin9327: true 120fps RTX 5080 CUDA real-time GPU fluid advection, 100,000 velocity-streaked 3D particles, gravitationally-lensed black hole & relativistic accretion disk, recursive branching fractal lightning, rippled mirror reflection, 4-frame sakuga ink impact flash, and supersonic supernova shockwave detonation" /></a>
-
-<sub><b>HOLLOW SINGULARITY</b> &mdash; <b>120 fps</b> RTX 5080 CUDA real-time <b>GPU fluid plasma + 100,000 3D particles + gravitational lensing black hole &amp; branching fractal lightning</b> (Twin Vortices &rarr; Singularity Collapse &rarr; Hollow Detonation) &middot; 40 fps inline WebP &middot; click for <a href="https://github.com/kevin9327/kevin9327/blob/main/assets/vfx-ultimate.mp4">True 120 fps HD MP4</a></sub>
-
-<br/><br/>
-
-</div>
-<!-- vfx-ultimate:end -->
 
 <!-- hyper-trench:start -->
 <div align="center">
