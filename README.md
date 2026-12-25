@@ -1,3 +1,15 @@
+<!-- flow-hero:start -->
+<div align="center">
+
+<a href="https://github.com/kevin9327/kevin9327/blob/main/assets/flow-hero.mp4" title="SINGULARITY FORGE — Nano Banana × GPU Optical Flow"><img src="https://raw.githubusercontent.com/kevin9327/kevin9327/main/assets/flow-hero.webp?v=20261225" width="100%" alt="SINGULARITY FORGE — kevin9327: 3-act seamless looping cinematic hero built with Nano Banana art plates and a custom CUDA 3D depth-parallax & curl-noise optical-flow shader (Observatory → Containment → Merge Core)" /></a>
+
+<sub><b>SINGULARITY FORGE</b> &mdash; 3-act seamless hero loop built with <b>Nano Banana</b> keyframe plates &times; custom <b>CUDA 3D depth-parallax &amp; curl-noise optical-flow shader</b> (Observatory &rarr; Containment &rarr; Merge Core) &middot; click for <a href="https://github.com/kevin9327/kevin9327/blob/main/assets/flow-hero.mp4">720p HD MP4</a></sub>
+
+<br/><br/>
+
+</div>
+<!-- flow-hero:end -->
+
 <!-- showcase:start (newest first; publish.py prepends here) -->
 <div align="center">
 
