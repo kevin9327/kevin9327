@@ -1,3 +1,15 @@
+<!-- eclipse-titan-3d:start -->
+<div align="center">
+
+<a href="https://github.com/kevin9327/kevin9327/blob/main/assets/eclipse-titan-3d.mp4" title="ECLIPSE TITAN // 3D — 45m Colossal World Boss Fight (Blender 5.2 Cycles OptiX × RTX 5080 CUDA True 120 FPS: Schwarzschild Black Hole Lensing, 3D Z-Buffer Time-Stop Domain, 6-Prism Orbital Beams, 32 Rail-Lances & Screen-Splitting Dimensional Rift Cut)"><img src="https://raw.githubusercontent.com/kevin9327/kevin9327/main/assets/eclipse-titan-3d.webp?v=20261225" width="100%" alt="ECLIPSE TITAN // 3D — kevin9327: full 3D raytraced AAA megalophobia world-boss fight rendered in Blender 5.2 Cycles OptiX and composited at true 120fps on RTX 5080 CUDA, pitting a 1.98m Pearl-White Cyber-Slayer against the 45-meter colossal ECLIPSE SOVEREIGN God-Titan (forged obsidian armor, 6.2m DamagedHelmet knight-god helm, 9.5m animated PrimaryIonDrive quantum singularity chest core, 6 articulated 21m Seraph blade-wings, 3 giant 24K gold celestial astrolabe rings & 32m World-Cleaver greatsword) over a shattered floating celestial sky-bridge with Schwarzschild gravitational-lensing Black Hole, 6-Prism Orbital Ion Beams, blade-run with 4 iridescent phase-mirror afterimages, true 3D Z-buffer spherical Chrono-Stop domain inversion with giant 3D astral clockface and 16 suspended crimson slashes, Phase II Crimson Solar Eclipse triple void-plasma cannons, 32 Gate-of-Babylon Orbital Rail-Lances, 4-frame sakuga flash, true screen-splitting diagonal Dimensional Rift Cut, radial reality glass-shatter, Twin-Helix Supernova sky pillar, 205,000 Z-occluded 3D particles, and live floating 999,999 CRIT AAA RPG HUD" /></a>
+
+<sub><b>ECLIPSE TITAN // 3D</b> &mdash; full <b>3D raytraced</b> <b>45m colossal world-boss</b> raid rendered in <b>Blender 5.2 Cycles OptiX</b> &times; <b>RTX 5080 CUDA</b> <b>120 fps</b> next-gen VFX: <b>Schwarzschild Black Hole Gravitational Lensing &middot; 6-Prism Orbital Ion Beams &amp; 32m Sword Blade-Run &middot; True 3D Z-Buffer Spherical Chrono-Stop Domain Inversion + Giant 3D Clockface &middot; Phase II Solar Eclipse Triple Void Cannons &middot; 32 Orbital Rail-Lances &middot; True Screen-Splitting Dimensional Rift Cut (차원절단) + Radial Glass-Shatter &amp; Twin-Helix Supernova (205K Z-occluded particles &amp; 999,999 CRIT HUD)</b> &middot; 24 fps inline WebP &middot; click for <a href="https://github.com/kevin9327/kevin9327/blob/main/assets/eclipse-titan-3d.mp4">True 120 fps HD MP4</a> (3D kitbash credits: DamagedHelmet by theblueturtle_ / Khronos, PrimaryIonDrive &amp; Soldier via Three.js, CC-BY 4.0)</sub>
+
+<br/><br/>
+
+</div>
+<!-- eclipse-titan-3d:end -->
+
 <!-- abyssal-raid-3d:start -->
 <div align="center">
 
