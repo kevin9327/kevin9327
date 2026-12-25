@@ -1,9 +1,9 @@
 <!-- vfx-ultimate:start -->
 <div align="center">
 
-<a href="https://github.com/kevin9327/kevin9327/blob/main/assets/vfx-ultimate.mp4" title="JUDGEMENT CUT // OVERDRIVE — True 120 FPS 3D Anime Combat & Skill VFX"><img src="https://raw.githubusercontent.com/kevin9327/kevin9327/main/assets/vfx-ultimate.webp?v=20261225" width="100%" alt="JUDGEMENT CUT // OVERDRIVE — kevin9327: 120fps 3D real-time anime sword duel & ultimate skill VFX rendered in Blender 5.2 EEVEE + CUDA bloom (2-bone IK duel, flame-eroding crescent slashes, 3-tier counter-rotating magic summoning circle, 36-slash Judgement Cut End dimensional fracture, 4-frame B&W sakuga impact flash, and 160-shard Dimension Shatter sky pillar)" /></a>
+<a href="https://github.com/kevin9327/kevin9327/blob/main/assets/vfx-ultimate.mp4" title="HOLLOW SINGULARITY — True 120 FPS GPU Fluid, 100K-Particle & Black Hole Skill VFX"><img src="https://raw.githubusercontent.com/kevin9327/kevin9327/main/assets/vfx-ultimate.webp?v=20261225-2" width="100%" alt="HOLLOW SINGULARITY — kevin9327: true 120fps RTX 5080 CUDA real-time GPU fluid advection, 100,000 velocity-streaked 3D particles, gravitationally-lensed black hole & relativistic accretion disk, recursive branching fractal lightning, rippled mirror reflection, 4-frame sakuga ink impact flash, and supersonic supernova shockwave detonation" /></a>
 
-<sub><b>JUDGEMENT CUT // OVERDRIVE</b> &mdash; <b>120 fps</b> real-time 3D combat &amp; skill VFX in <b>Blender 5.2 EEVEE</b> &times; <b>CUDA anamorphic bloom</b> (IK sword duel &rarr; 3-tier magic circle &rarr; 36-slash spatial fracture &rarr; 160-shard Dimension Shatter) &middot; 40 fps inline WebP &middot; click for <a href="https://github.com/kevin9327/kevin9327/blob/main/assets/vfx-ultimate.mp4">True 120 fps HD MP4</a></sub>
+<sub><b>HOLLOW SINGULARITY</b> &mdash; <b>120 fps</b> RTX 5080 CUDA real-time <b>GPU fluid plasma + 100,000 3D particles + gravitational lensing black hole &amp; branching fractal lightning</b> (Twin Vortices &rarr; Singularity Collapse &rarr; Hollow Detonation) &middot; 40 fps inline WebP &middot; click for <a href="https://github.com/kevin9327/kevin9327/blob/main/assets/vfx-ultimate.mp4">True 120 fps HD MP4</a></sub>
 
 <br/><br/>
 
