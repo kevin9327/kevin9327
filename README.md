@@ -1,3 +1,15 @@
+<!-- r2v-action:start -->
+<div align="center">
+
+<a href="https://github.com/kevin9327/kevin9327/blob/main/assets/r2v-action.mp4" title="ZERO-DAY PROTOCOL — 9-Shot R2V High-Speed Action Reel"><img src="https://raw.githubusercontent.com/kevin9327/kevin9327/main/assets/r2v-action.webp?v=20261225" width="100%" alt="ZERO-DAY PROTOCOL — kevin9327: 9-shot R2V reference-locked high-speed cyberpunk action reel (Standoff → Ignition → Hypersonic Dive → Laser Wall-Run → Parry Clash → Titan Dash → Apex Overdrive → Zero-Day Cleave → Heroic Sheathe) powered by Nano Banana master anchor + RTX 5080 CUDA whip-pan, slash-wipe & sakuga impact engine" /></a>
+
+<sub><b>ZERO-DAY PROTOCOL</b> &mdash; 9-shot <b>R2V (Reference-to-Video)</b> high-speed action reel built from a <b>Nano Banana</b> master identity anchor (Shot 01 &rarr; 02&ndash;09) &times; custom <b>CUDA whip-pan, slash-wipe &amp; sakuga impact-frame engine</b> &middot; click for <a href="https://github.com/kevin9327/kevin9327/blob/main/assets/r2v-action.mp4">720p HD MP4</a> &middot; <a href="https://github.com/kevin9327/kevin9327/blob/main/assets/r2v-action-storyboard.jpg">3&times;3 R2V Storyboard</a></sub>
+
+<br/><br/>
+
+</div>
+<!-- r2v-action:end -->
+
 <!-- flow-hero:start -->
 <div align="center">
 
