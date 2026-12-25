@@ -1,3 +1,15 @@
+<!-- vfx-ultimate:start -->
+<div align="center">
+
+<a href="https://github.com/kevin9327/kevin9327/blob/main/assets/vfx-ultimate.mp4" title="JUDGEMENT CUT // OVERDRIVE — True 120 FPS 3D Anime Combat & Skill VFX"><img src="https://raw.githubusercontent.com/kevin9327/kevin9327/main/assets/vfx-ultimate.webp?v=20261225" width="100%" alt="JUDGEMENT CUT // OVERDRIVE — kevin9327: 120fps 3D real-time anime sword duel & ultimate skill VFX rendered in Blender 5.2 EEVEE + CUDA bloom (2-bone IK duel, flame-eroding crescent slashes, 3-tier counter-rotating magic summoning circle, 36-slash Judgement Cut End dimensional fracture, 4-frame B&W sakuga impact flash, and 160-shard Dimension Shatter sky pillar)" /></a>
+
+<sub><b>JUDGEMENT CUT // OVERDRIVE</b> &mdash; <b>120 fps</b> real-time 3D combat &amp; skill VFX in <b>Blender 5.2 EEVEE</b> &times; <b>CUDA anamorphic bloom</b> (IK sword duel &rarr; 3-tier magic circle &rarr; 36-slash spatial fracture &rarr; 160-shard Dimension Shatter) &middot; 40 fps inline WebP &middot; click for <a href="https://github.com/kevin9327/kevin9327/blob/main/assets/vfx-ultimate.mp4">True 120 fps HD MP4</a></sub>
+
+<br/><br/>
+
+</div>
+<!-- vfx-ultimate:end -->
+
 <!-- hyper-trench:start -->
 <div align="center">
 
