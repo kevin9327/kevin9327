@@ -1,3 +1,15 @@
+<!-- domain-clash-3d:start -->
+<div align="center">
+
+<a href="https://github.com/kevin9327/kevin9327/blob/main/assets/domain-clash-3d.mp4" title="DOMAIN CLASH // 3D — True 120 FPS 3D Multi-VFX Boss Fight (150K GPU Particles, Fire Tornado vs Black Hole, 3D Beam Struggle & 8-Hit Slash Storm)"><img src="https://raw.githubusercontent.com/kevin9327/kevin9327/main/assets/domain-clash-3d.webp?v=20261225" width="100%" alt="DOMAIN CLASH // 3D — kevin9327: true 120fps RTX 5080 CUDA 3D multi-VFX boss fight featuring 150,000 3D particles, real-time GPU fluid plasma, 5-hit hypersonic flash-step clashes, towering 3D volumetric Fire Tornado vs gravitationally-lensed Black Hole, full 3D dual-beam clash struggle with orbiting camera, 8-hit curved 3D crescent slash storm, wet-obsidian 3D mirror arena shockwaves, 4-frame sakuga impact flash, and a 3D supernova sky pillar detonation" /></a>
+
+<sub><b>DOMAIN CLASH // 3D</b> &mdash; <b>120 fps</b> RTX 5080 CUDA full-3D multi-VFX boss battle: <b>150,000 3D particles + GPU fluid + towering Fire Tornado vs Black Hole + 3D Dual-Beam Struggle + 8-Hit Crescent Slash Storm + wet-obsidian 3D mirror arena shockwaves</b> &middot; 40 fps inline WebP &middot; click for <a href="https://github.com/kevin9327/kevin9327/blob/main/assets/domain-clash-3d.mp4">True 120 fps HD MP4</a></sub>
+
+<br/><br/>
+
+</div>
+<!-- domain-clash-3d:end -->
+
 <!-- vfx-ultimate:start -->
 <div align="center">
 
