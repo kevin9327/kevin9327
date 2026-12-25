@@ -1,3 +1,15 @@
+<!-- blue-rift:start -->
+<div align="center">
+
+<a href="https://github.com/kevin9327/kevin9327/blob/main/assets/blue-rift.mp4" title="BLUE RIFT (블루 리프트) — full gameplay video with sound"><img src="https://raw.githubusercontent.com/kevin9327/kevin9327/main/assets/blue-rift.webp?v=20261225" width="100%" alt="BLUE RIFT — kevin9327: gameplay of a 3D mecha action game that runs in the browser. A mech skims the open sea, its rail cannon splits the ocean into three water canyons, a freeze skill turns the whole sea to ice under an aurora, a summoned tsunami sweeps the enemy fleet during a solar eclipse, and it clashes blades with a rival mech before cutting a giant carrier in half" /></a>
+
+<sub><b>BLUE RIFT // 블루 리프트</b> &mdash; gameplay from a <b>3D mecha action game that runs in the browser</b> (WebGL2): <b>split the sea with a rail cannon &middot; freeze it solid &middot; call down a tsunami &middot; parry a rival mech &middot; fly a water trench into the final carrier</b> &middot; 14 skills with awakenings, loot, five bosses and an endless mode &middot; click for the <a href="https://github.com/kevin9327/kevin9327/blob/main/assets/blue-rift.mp4">full gameplay video with sound</a></sub>
+
+<br/><br/>
+
+</div>
+<!-- blue-rift:end -->
+
 <!-- world-splitter-3d:start -->
 <div align="center">
 
