@@ -1,3 +1,15 @@
+<!-- chrono-fracture-3d:start -->
+<div align="center">
+
+<a href="https://github.com/kevin9327/kevin9327/blob/main/assets/chrono-fracture-3d.mp4" title="CHRONO FRACTURE // 3D — 8 Viral Real-Time Game VFX Showcase: Clockwork Astrolabe, Time-Stop Prism Dome, Anti-Gravity Mirror-Marble Floor, Constellation Plexus, 1/r² Gravitational-Lensing Black Hole, Stencil Alternate-Dimension Rifts, Sakuga Flash & 3D Voronoi Stained-Glass Reality Shatter (Blender 5.2 Cycles OptiX × RTX 5080 CUDA True 120 FPS)"><img src="https://raw.githubusercontent.com/kevin9327/kevin9327/main/assets/chrono-fracture-3d.webp?v=20261226" width="100%" alt="CHRONO FRACTURE // 3D — kevin9327: full 3D raytraced viral game-VFX boss ultimate rendered in Blender 5.2 Cycles OptiX and composited at true 120fps with bidirectional DIS optical flow on RTX 5080 CUDA, combining 8 trending X/Instagram/AAA real-time VFX mechanics in one continuous zero-glitch 3rd-person mocap combat sequence: a precision 3D Golden Clockwork Astrolabe & Roman-Numeral Magic Circle reflecting on obsidian hex marble, an expanding iridescent Time-Stop Glass Refraction Dome, 54 anti-gravity levitating hexagonal obsidian-gold floor slabs framing an Obsidian Sanctuary colonnade, 42 orbiting diamond star-nodes linked by Z-depth-occluded Constellation Plexus starlight filaments, an Interstellar-style Black Hole Singularity with dual-plane Doppler accretion disk and true 1/r^2 screen-space Gravitational Lensing warp bending the pillars, 7 Vergil/Acheron Dimensional Space-Rift slashes stencil-peeking into a crimson-gold alternate starry universe, a 3-frame monochrome-crimson Sakuga impact frame, and 48 raytraced beveled 3D Voronoi iridescent stained-glass prism shards exploding with rainbow chromatic dispersion and a crystal-shattering Boss HP bar HUD" /></a>
+
+<sub><b>CHRONO FRACTURE // 3D</b> &mdash; <b>8&times; Viral X/IG &amp; AAA Game VFX</b> fused into one <b>3D raytraced</b> mocap ultimate (<b>Blender 5.2 Cycles OptiX</b> &times; <b>RTX 5080 CUDA</b> optical-flow <b>120 fps</b>): <b>3D Golden Clockwork Astrolabe &middot; Time-Stop Prism Refraction Dome &middot; Anti-Gravity Levitating Obsidian Hex-Marble Floor &middot; Z-Occluded Constellation Plexus &middot; True 1/r&sup2; Gravitational-Lensing Black Hole Singularity &middot; 7 Stencil Alternate-Dimension Space-Rift Slashes &middot; 3-Frame Sakuga Flash &middot; 3D Voronoi Iridescent Stained-Glass Reality Shatter + Shattering Crystal Boss HP Bar HUD</b> &middot; 640&times;360 24 fps inline WebP &middot; click for <a href="https://github.com/kevin9327/kevin9327/blob/main/assets/chrono-fracture-3d.mp4">True 120 fps HD MP4</a> (3D &amp; mocap credits: Soldier via Three.js, katana &amp; Mixamo combat clips via SamuraiThirdPersonTemplateThreeJS &amp; THREEjs_RPG_Game)</sub>
+
+<br/><br/>
+
+</div>
+<!-- chrono-fracture-3d:end -->
+
 <!-- blue-rift:start -->
 <div align="center">
 
